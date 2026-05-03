@@ -6,10 +6,7 @@ Samples: Approximately 30,000
 Features: Approximately 24
 Task: Binary classification (default vs non-default)
 
-The dataset is NOT included. Download it from:
-https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients-dataset
-
-After downloading, place the file inside a folder named “data” in the project directory.
+After downloading the dataset, place the file inside a folder named “data” in the project directory.
 
 ## Setup Instructions:
 

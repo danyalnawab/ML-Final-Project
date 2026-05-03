@@ -1,0 +1,126 @@
+Experiment
+Hidden Size: 16
+Learning Rate: 0.01
+Epochs: 100
+Train Accuracy: 0.7782083333333333
+Test Accuracy: 0.7811666666666667
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.01
+Epochs: 100
+Threshold: 0.3
+Train Accuracy: 0.7782083333333333
+Test Accuracy: 0.7811666666666667
+Confusion Matrix:
+[[   0 4687]
+ [   0 1313]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.01
+Epochs: 100
+Threshold: 0.3
+Train Accuracy: 0.7782083333333333
+Test Accuracy: 0.7811666666666667
+Confusion Matrix:
+[[   0 4687]
+ [   0 1313]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.01
+Epochs: 100
+Threshold: 0.3
+Train Accuracy: 0.7782083333333333
+Test Accuracy: 0.7811666666666667
+Confusion Matrix:
+[[   0 4687]
+ [   0 1313]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 300
+Threshold: 0.5
+Train Accuracy: 0.7612083333333334
+Test Accuracy: 0.7543333333333333
+Confusion Matrix:
+[[4177  510]
+ [ 964  349]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 400
+Threshold: 0.4
+Train Accuracy: 0.7763333333333333
+Test Accuracy: 0.7793333333333333
+Confusion Matrix:
+[[4048  639]
+ [ 917  396]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 400
+Threshold: 0.35
+Train Accuracy: 0.78025
+Test Accuracy: 0.7798333333333334
+Confusion Matrix:
+[[3372 1315]
+ [ 781  532]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 400
+Threshold: 0.35
+Train Accuracy: 0.7785833333333333
+Test Accuracy: 0.781
+Confusion Matrix:
+[[3566 1121]
+ [ 811  502]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 400
+Threshold: 0.35
+Train Accuracy: 0.7843333333333333
+Test Accuracy: 0.7856666666666666
+Confusion Matrix:
+[[3603 1084]
+ [ 764  549]]
+
+----------------------
+
+Experiment
+Hidden Size: 16
+Learning Rate: 0.005
+Epochs: 400
+Threshold: 0.35
+Train Accuracy: 0.7843333333333333
+Test Accuracy: 0.7856666666666666
+Confusion Matrix:
+[[3603 1084]
+ [ 764  549]]
+
+----------------------
+
